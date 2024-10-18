@@ -8,4 +8,5 @@ Marbled's Core is a core mod used by some of MarbledNulls (my) mods. It can also
 To get Steel, you want to get 4 Iron and 4 Coal/Charcoal and craft Steel Scrap. Smelt Steel Scrap to obtain a Steel Ingot.
 
 (1.18+) To get Titanium, go to between y-64 and y-32 and find Deepslate Titanium Ore, smelt it to get Raw Titanium and smelt it again to get Titanium Ingots.
+
 (1.16.5) To get Titanium, go to Diamond level (y16) and find Titanium Ore, smelt it to get Titanium Ingots.
