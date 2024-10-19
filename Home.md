@@ -6,4 +6,5 @@ Marbled's Core is a core mod for [Forge](https://files.minecraftforge.net/net/mi
 ![Marbled's Core Banner](https://cdn.modrinth.com/data/cached_images/723c7eed1e676779ae39e327f460d2583dde76da.png)
 
 CurseForge: https://www.curseforge.com/minecraft/mc-mods/marbleds-core
+
 Modrinth: https://modrinth.com/mod/marbleds-core
