@@ -1,9 +1,12 @@
 ## 1.0.3.0
 - (1.16.5) Titanium ore texture parity change
-- Changed versioning system
+- (1.19.2) Deleted tag that doesn't exist in this version
+- Changed versioning system and credits
 - Fixed Titanium generating too rarely
 - Fixed Titanium armor attributes
-- Fixed log spams relating to Steel/Titanium blocks
+- Fixed log spams relating to Steel/Titanium blocks and armor trims
+- Fixed MCORE breaking some Forge tags
+- Fixed items not being in proper tags
 ## 1.0.2
 - Backported to 1.16.5, and 1.19.2
 - Balanced and tweaked armor, weapon, and tool damages/speeds/durabilitys
