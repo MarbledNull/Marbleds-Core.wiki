@@ -1,4 +1,5 @@
 ## 1.0.3.0
+- (1.16.5) Titanium ore texture parity change
 - Changed versioning system
 - Fixed Titanium generating too rarely
 - Fixed Titanium armor attributes
