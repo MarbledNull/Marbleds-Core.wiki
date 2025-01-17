@@ -1,3 +1,6 @@
+### 1.19.2-1.0.3.1
+- Fixed crash "has failed to load correctly"
+
 ## 1.0.3.0
 - (1.16.5) Titanium ore texture parity change
 - (1.19.2) Deleted tag that doesn't exist in this version
