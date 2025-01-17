@@ -1,4 +1,4 @@
-### 1.19.2-1.0.3.1
+## 1.19.2-1.0.3.1
 - Fixed crash "has failed to load correctly"
 
 ## 1.0.3.0
